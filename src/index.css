@@ -1,0 +1,4 @@
+/* Global reset lives mostly in App.css :root */
+#root {
+  min-height: 100vh;
+}
